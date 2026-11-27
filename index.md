@@ -3,11 +3,11 @@ layout: default
 title: Arcade
 ---
 
-***
-
 # Arcade
 
-## Game of Life:
+***
+
+## Game of Life
 
 [PLAY](gol)
 
@@ -15,7 +15,7 @@ title: Arcade
 
 - [Source code](https://github.com/ryan-rashidian/game-of-life)
 
-## Gravi2D:
+## Gravi2D
 
 [PLAY](gravi2d)
 
@@ -23,7 +23,7 @@ Gravity simulation sandbox with 2D objects.
 
 - [Source code](https://github.com/ryan-rashidian/gravi2d)
 
-## Snake:
+## Snake
 
 [PLAY](snake)
 
